@@ -723,7 +723,7 @@ with tab3:
             },
             category_orders={"actor": ACTOR_LIST},
         )
-        ig_risk_rv.update_traces(textangle=0, textposition="inside", cliponaxis=False)
+        fig_risk_rv.update_traces(textangle=0, textposition="inside", cliponaxis=False)
         fig_risk_rv.update_layout(
             xaxis_range=[0, 5.6],
             xaxis_dtick=1,
