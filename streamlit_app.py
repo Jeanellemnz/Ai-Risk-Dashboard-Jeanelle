@@ -491,11 +491,13 @@ with tab1:
             },
             category_orders={"actor": actor_summary["actor"].tolist()},
         )
+        fig_rv.update_traces(textangle=0, textposition="inside", cliponaxis=False)
         fig_rv.update_layout(
             xaxis_range=[0, 5.6],
             yaxis_title="",
             xaxis_title="Directional Mean of 1–5 Ordinal Medians (equal risk weight)",
             legend_title="",
+            legend=dict(orientation="h", yanchor="bottom", y=1.02, xanchor="left", x=0),
             paper_bgcolor="rgba(0,0,0,0)",
             plot_bgcolor="rgba(0,0,0,0)",
             font_color=COLOR_TEXT,
@@ -516,6 +518,7 @@ with tab1:
             category_orders={"actor": actor_summary["actor"].tolist()},
         )
         fig_gap.add_vline(x=0, line_width=1.5, line_color=COLOR_LINE)
+        fig_gap.update_traces(textangle=0, textposition="inside", cliponaxis=False)
         fig_gap.update_layout(
             xaxis_range=[-3.5, 2.2],
             yaxis_title="",
@@ -720,12 +723,14 @@ with tab3:
             },
             category_orders={"actor": ACTOR_LIST},
         )
+        ig_risk_rv.update_traces(textangle=0, textposition="inside", cliponaxis=False)
         fig_risk_rv.update_layout(
             xaxis_range=[0, 5.6],
             xaxis_dtick=1,
             yaxis_title="",
             xaxis_title="Exact Expert-Median Rating (1–5 scale)",
             legend_title="",
+            legend=dict(orientation="h", yanchor="bottom", y=1.02, xanchor="left", x=0),
             paper_bgcolor="rgba(0,0,0,0)",
             plot_bgcolor="rgba(0,0,0,0)",
             font_color=COLOR_TEXT,
